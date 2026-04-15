@@ -1,0 +1,112 @@
+<!-- public/index.html -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestão de Academia</title>
+    <link rel="stylesheet" href="">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏋️ Sistema de Gestão de Academia</h1>
+            <div class="stats-container" id="stats-container">
+                <!-- Estatísticas serão carregadas aqui -->
+            </div>
+        </header>
+
+        <main>
+            <div class="form-section">
+                <h2>📝 Cadastro de Aluno</h2>
+                <form id="aluno-form">
+                    <div class="form-group">
+                        <input type="text" id="nome" placeholder="Nome completo" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="E-mail" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="telefone" placeholder="Telefone" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="plano" required>
+                            <option value="">Selecione o plano</option>
+                            <option value="basico">Básico - R$ 89,90</option>
+                            <option value="intermediario">Intermediário - R$ 129,90</option>
+                            <option value="premium">Premium - R$ 189,90</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Cadastrar Aluno</button>
+                </form>
+            </div>
+
+            <div class="search-section">
+                <input type="text" id="search" placeholder="🔍 Buscar aluno por nome..." class="search-input">
+            </div>
+
+            <div class="table-section">
+                <h2>📋 Lista de Alunos</h2>
+                <div class="table-container">
+                    <table id="alunos-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Nome</th>
+                                <th>E-mail</th>
+                                <th>Telefone</th>
+                                <th>Plano</th>
+                                <th>Data Início</th>
+                                <th>Status</th>
+                                <th>Pagamento</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="alunos-list">
+                            <tr>
+                                <td colspan="9" class="loading">Carregando alunos...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal para edição -->
+    <div id="edit-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>✏️ Editar Aluno</h2>
+            <form id="edit-form">
+                <input type="hidden" id="edit-id">
+                <div class="form-group">
+                    <input type="text" id="edit-nome" placeholder="Nome completo" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="edit-email" placeholder="E-mail" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="edit-telefone" placeholder="Telefone" required>
+                </div>
+                <div class="form-group">
+                    <select id="edit-plano" required>
+                        <option value="basico">Básico - R$ 89,90</option>
+                        <option value="intermediario">Intermediário - R$ 129,90</option>
+                        <option value="premium">Premium - R$ 189,90</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <select id="edit-status">
+                        <option value="ativo">Ativo</option>
+                        <option value="inativo">Inativo</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Salvar Alterações</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

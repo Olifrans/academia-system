@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1776208453420,
+    "nome": "Teste",
+    "email": "teste@gamil.com",
+    "telefone": "4556465654",
+    "plano": "basico",
+    "dataInicio": "2026-04-14",
+    "status": "ativo",
+    "pagamentoEmDia": true
+  },
+  {
+    "id": 1776209871355,
+    "nome": "Francisco",
+    "email": "frans@gmail.com",
+    "telefone": "445554545",
+    "plano": "basico",
+    "dataInicio": "2026-04-14",
+    "status": "ativo",
+    "pagamentoEmDia": true
+  },
+  {
+    "id": 1776212653183,
+    "nome": "teste",
+    "email": "teste@tes.com",
+    "telefone": "5435454",
+    "plano": "basico",
+    "dataInicio": "2026-04-15",
+    "status": "ativo",
+    "pagamentoEmDia": true
+  }
+]
